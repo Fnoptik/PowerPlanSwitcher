@@ -1,6 +1,5 @@
 # PowerPlanSwitcher
 Auto-switch Windows power plans by active window and background processes (PowerShell).
-# PowerPlanSwitcher
 Утилита на PowerShell для автоматического переключения схем электропитания Windows в зависимости от активного окна и запущенных фоновых процессов. Работает в области уведомлений и не требует установки сторонних модулей.
 
 ## Зачем нужен скрипт
